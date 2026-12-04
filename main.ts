@@ -1,15 +1,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const recipe = [
-  "PARMESAN-LACE GOAT CHEESE OMELETTE (Serves 1, 8-in nonstick)",
-  "Eggs: 3 large, 1 tsp water, 1/4 tsp salt, 1/8 tsp pepper.",
-  "Fillings: 3 tbsp grated Parmesan, 2 tbsp goat cheese. Extras: 1 tbsp butter, 1 tsp honey, 1/8 tsp chili flakes, 1 tbsp chives, 1/4 tsp lemon zest.",
-  "1. Whisk egg mix 30 sec; rest 5 min; warm plate.",
-  "2. Heat pan medium 1 min; melt butter 30 sec till foamy; scatter Parmesan 25 sec till lacy, set medium-low.",
-  "3. Pour eggs; wait 10 sec, swirl top with spatula 35 sec to glossy curds, lace intact.",
-  "4. Set low; dot goat cheese on half 20 sec. Off heat, fold onto plate crisp-side up; rest 30 sec, add honey, chili, chives, zest.",
-  "Variations: A) Chili-Lace: swap Parmesan for 1/3 cup cheddar; honey & chili for 1 tsp chili crisp, 2 tbsp scallions. B) Potato-Chip: skip salt, lace, honey, chili; soak 1/2 cup crushed salted chips in eggs 3 min.",
-  "Tips: 1) 5-min pre-salt relaxes proteins; water steams fluffy. 2) Lower heat sets lace gold. 3) Fold glossy; carryover sets silky, never rubbery.",
+  "CRISPY-SAGE OMELETTE (Serves 1, 8-inch nonstick)",
+  "Eggs: 3 large, 1 tsp water, 1/8 tsp kosher salt, 1/8 tsp black pepper.",
+  "Fillings: 4 sage leaves, 2 tbsp goat cheese, 2 tbsp cheddar. Extras: 1 tbsp unsalted butter, 1 tsp honey, 1 tbsp chives.",
+  "1. Whisk eggs, water, salt, pepper 30 sec until smooth; rest 5 min.",
+  "2. Melt butter on medium 40 sec until foamy; crisp sage medium-low 25 sec, lift to bowl.",
+  "3. Pour eggs; push edges with spatula, tilting so liquid fills gaps, 45 sec until glossy.",
+  "4. Set low; dot cheeses on half 20 sec. Off heat, slide to warm plate, fold; rest 30 sec, add sage, honey, chives.",
+  "Variations (keep eggs, butter): A) Chili-Crisp: cook 2 tbsp scallion whites 25 sec; 2 tbsp cream cheese, 1 tsp chili crisp, 1 tbsp scallion greens. B) Kettle-Chip: skip salt; soak 1/2 cup crushed salted chips in eggs 2 min; 2 tbsp sour cream, 1 tbsp chives.",
+  "Tips: 1) Pre-salt relaxes proteins; water steams fluffy. 2) Foaming butter sets gold. 3) Fold glossy; carryover sets silky, never rubbery.",
 ].join("\n");
 
 const byteLength = Buffer.byteLength(recipe, "utf8");
